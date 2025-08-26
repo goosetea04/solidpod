@@ -103,6 +103,7 @@ const String profileDoc = 'PersonalProfileDocument';
 /// file content.
 
 const String acl = 'http://www.w3.org/ns/auth/acl#';
+const String acp = 'http://www.w3.org/ns/solid/acp#';
 const String foaf = 'http://xmlns.com/foaf/0.1/';
 // const String ldp = 'http://www.w3.org/ns/ldp#';
 const String rdf = 'http://www.w3.org/1999/02/22-rdf-syntax-ns#';

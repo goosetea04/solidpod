@@ -31,7 +31,7 @@ library;
 import 'package:rdflib/rdflib.dart';
 
 import 'package:solidpod/src/solid/constants/common.dart'
-    show acl, foaf, rdf, terms, vcard;
+    show acl, foaf, rdf, terms, vcard, acp;
 
 // /// Predicates schema.
 
@@ -160,6 +160,9 @@ final NS foafNS = (prefix: 'foaf', ns: Namespace(ns: foaf));
 ///
 
 final NS rdfNS = (prefix: 'rdf', ns: Namespace(ns: rdf));
+
+/// Namespace for ACP
+final NS acpNS = (prefix: 'acp', ns: Namespace(ns: acp));
 
 ///
 
